@@ -76,8 +76,4 @@ tests/              unit and end-to-end checks
 - Try a lightweight classifier on the same field scores and keep it only if held-out errors justify it.
 - Log an error table with representative cases and what changed in response.
 
-## Builds on
 
-The normalisation and noise model are adapted from my Amazon ML Challenge 2026 entity resolution work with Team
-Amizon ([amazon-ml-challenge-2026-clover](https://github.com/gitswagata1/amazon-ml-challenge-2026-clover)), cut
-down to a two-file supplier setting that runs with no dependencies. MIT licensed; see [LICENSE](LICENSE).
