@@ -9,7 +9,7 @@ when names are spelt differently, addresses are missing and the two systems shar
 
 ## Run it
 
-Python 3.9 or later. No packages to install.
+Python 3.10 or later. No packages to install.
 
 ```bash
 python -m linkage.generate --seed 42 --out data/fixture        # labeled synthetic fixture (already committed)
