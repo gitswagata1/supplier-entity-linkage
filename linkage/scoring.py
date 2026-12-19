@@ -61,8 +61,10 @@ def compare(a, b):
         f["vendor_id"] = "missing"
         reasons.append("ID_MISSING")
 
-    used = {k: w for k, w in WEIGHTS.items() if f[k] is not None}
-    f["score"] = round(sum(f[k] * w for k, w in used.items()) / sum(used.values()), 3)
+    # integer arithmetic (thousandths, weights in hundredths) so the score is identical on every Python version
+    used = {k: round(w * 100) for k, w in WEIGHTS.items() if f[k] is not None}
+    total = sum(round(f[k] * 1000) * w for k, w in used.items())
+    f["score"] = ((2 * total + sum(used.values())) // (2 * sum(used.values()))) / 1000
     return f, reasons
 
 
