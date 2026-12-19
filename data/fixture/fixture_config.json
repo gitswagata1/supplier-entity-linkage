@@ -1,0 +1,16 @@
+{
+  "seed": 42,
+  "n_families": 360,
+  "twin_rate": 0.25,
+  "dev_share": 0.5,
+  "noise": {
+    "typo": 0.25,
+    "spelling": 0.5,
+    "missing_address": 0.15,
+    "missing_postcode": 0.12,
+    "id_conflict": 0.05
+  },
+  "n_entities": 441,
+  "n_supplier_a": 399,
+  "n_supplier_b": 379
+}

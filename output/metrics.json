@@ -1,0 +1,162 @@
+{
+  "config": {
+    "match_cut": 0.87,
+    "review_cut": 0.75,
+    "dev_auto_match_f1": 0.9908256880733944,
+    "max_df": 15,
+    "weights": {
+      "name": 0.55,
+      "address": 0.15,
+      "house": 0.15,
+      "postcode": 0.15
+    }
+  },
+  "splits": {
+    "dev": {
+      "split": "dev",
+      "records_a": 194,
+      "records_b": 186,
+      "all_possible_pairs": 36084,
+      "candidate_pairs": 553,
+      "pair_reduction": 0.9846746480434542,
+      "true_pairs": 166,
+      "true_pairs_surfaced": 165,
+      "blocking_recall": 0.9939759036144579,
+      "missed_by_blocking": 1,
+      "auto_match": {
+        "tp": 162,
+        "fp": 0,
+        "fn": 4,
+        "precision": 1.0,
+        "recall": 0.9759036144578314,
+        "f1": 0.9878048780487805
+      },
+      "fn_breakdown": {
+        "missed_by_blocking": 1,
+        "sent_to_review": 3,
+        "scored_non_match": 0
+      },
+      "review_volume": 30,
+      "true_pairs_in_review": 3,
+      "share_of_true_pairs_in_review": 0.018072289156626505,
+      "baseline_exact_name_postcode": {
+        "tp": 97,
+        "fp": 0,
+        "fn": 69,
+        "precision": 1.0,
+        "recall": 0.5843373493975904,
+        "f1": 0.7376425855513308
+      }
+    },
+    "test": {
+      "split": "test",
+      "records_a": 205,
+      "records_b": 193,
+      "all_possible_pairs": 39565,
+      "candidate_pairs": 770,
+      "pair_reduction": 0.980538354606344,
+      "true_pairs": 177,
+      "true_pairs_surfaced": 177,
+      "blocking_recall": 1.0,
+      "missed_by_blocking": 0,
+      "auto_match": {
+        "tp": 172,
+        "fp": 0,
+        "fn": 5,
+        "precision": 1.0,
+        "recall": 0.9717514124293786,
+        "f1": 0.9856733524355301
+      },
+      "fn_breakdown": {
+        "missed_by_blocking": 0,
+        "sent_to_review": 5,
+        "scored_non_match": 0
+      },
+      "review_volume": 46,
+      "true_pairs_in_review": 5,
+      "share_of_true_pairs_in_review": 0.02824858757062147,
+      "baseline_exact_name_postcode": {
+        "tp": 109,
+        "fp": 0,
+        "fn": 68,
+        "precision": 1.0,
+        "recall": 0.615819209039548,
+        "f1": 0.7622377622377622
+      }
+    }
+  },
+  "blocking": {
+    "name_token": {
+      "pairs": 1731,
+      "largest_block": 14,
+      "largest_block_key": "plmrs"
+    },
+    "name_pair": {
+      "pairs": 654,
+      "largest_block": 6,
+      "largest_block_key": "mtl stl"
+    },
+    "postcode_token": {
+      "pairs": 384,
+      "largest_block": 3,
+      "largest_block_key": "560037|drlks"
+    },
+    "vendor_id": {
+      "pairs": 167,
+      "largest_block": 2,
+      "largest_block_key": "SYNMYGJM7861"
+    },
+    "_too_common_words": [
+      "drlks",
+      "frgngs",
+      "fstnrs",
+      "gl",
+      "kmpnts",
+      "kmr",
+      "kstngs",
+      "lgstks",
+      "lktrkls",
+      "ls",
+      "mkn",
+      "ngnrng",
+      "pkgng",
+      "prdkts",
+      "prksn",
+      "prts",
+      "ps",
+      "r",
+      "rvr",
+      "sprngs",
+      "stl",
+      "t",
+      "tls",
+      "vrngs"
+    ],
+    "_too_common_examples": [
+      "alloys",
+      "arora",
+      "auto",
+      "bearings",
+      "castings",
+      "components",
+      "eagle",
+      "electricals",
+      "engineering",
+      "fasteners",
+      "forgings",
+      "hydraulics",
+      "kumar",
+      "logistics",
+      "machine",
+      "packaging",
+      "parts",
+      "pipes",
+      "precision",
+      "products",
+      "rubber",
+      "springs",
+      "steel",
+      "tools"
+    ]
+  }
+}

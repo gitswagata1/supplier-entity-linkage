@@ -1,0 +1,1 @@
+# Standard library only. Tested on Python 3.9 to 3.13. Nothing to install.

@@ -1,0 +1,31 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    strategy:
+      matrix:
+        python-version: ["3.9", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Tests (includes a check that the committed fixture matches the generator)
+        run: python -m unittest discover -s tests -v
+      - name: Full run reproduces the committed output
+        run: |
+          python -m linkage.run --a data/fixture/supplier_a.csv --b data/fixture/supplier_b.csv \
+            --truth data/fixture/truth.csv --out /tmp/out
+          diff /tmp/out/summary.md output/summary.md
+          diff /tmp/out/review.csv output/review.csv

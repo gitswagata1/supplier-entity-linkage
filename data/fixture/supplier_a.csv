@@ -1,0 +1,400 @@
+record_id,supplier_name,address,postcode,vendor_id
+A00001,Star Machine Tools Private Limited,"Plot No. 173, MIDC Road, Manesar",122061,SYNUZBTN4168
+A00002,Annapurna Hydraulics Limited,"Plot No. 80, Station Road, Bengaluru",560098,SYNLDCND5594
+A00003,Kumar Precision Parts,"Plot No. 350, Udyog Vihar, Gurugram",122023,
+A00004,Goyal Bearings Limited,"Plot No. 208, Focal Point, Jamshedpur",831005,SYNTJTTR2563
+A00005,Kumar Pipes,"Plot No. 358, Sector 37, Rajkot",360041,SYNYAAXG6915
+A00006,Mahalaxmi Precision Parts Private Limited,"Plot No. 20, Focal Point, Jamshedpur",831012,
+A00007,Apex Precision Parts Private Limited,"Plot No. 185, GT Road, Chennai",600086,SYNGDHWP5024
+A00008,Venkatesh Machine Tools LLP,"Plot No. 43, Sector 37, Pune",411020,SYNNYWEZ6551
+A00009,Krishna Engineering Private Limited,"Plot No. 369, Ring Road, Ludhiana",141062,SYNXRRGU2603
+A00010,Precision Forgings Enterprises Limited,"Plot No. 100, Station Road, Ludhiana",141059,SYNGHLEV0422
+A00011,Iyer Bearings,"Plot No. 311, MIDC Road, Ludhiana",141021,SYNBDLGG6884
+A00012,Unique Springs,"Plot No. 241, Ambattur Industrial Estate, Manesar",122022,SYNCRLHL4083
+A00013,Unique Forgings Limited,"Plot No. 28, Sector 37, Faridabad",121033,SYNTCUHJ6676
+A00014,National Tubes Limited,"Plot No. 355, MIDC Road, Manesar",122093,SYNQBPMX3794
+A00015,National Logistics Limited,"Plot No. 299, Peenya Industrial Estate, Pune",411030,SYNQWJQJ0748
+A00016,Arora Electricals LLP,"Plot No. 231, Peenya Industrial Estate, Manesar",122097,SYNHWJSR3471
+A00017,Mehta Fasteners Private Limited,"Plot No. 99, Industrial Area Phase 2, Manesar",122093,SYNUHRNC8478
+A00018,Bharat Springs Limited,"Plot No. 130, Station Road, Faridabad",121079,SYNJJJAZ1929
+A00019,Super Electricals LLP,"Plot No. 71, Focal Point, Faridabad",121051,SYNLWJHD0278
+A00020,Unique Springs,"Plot No. 49, Focal Point, Aurangabad",431085,SYNZHRMX6289
+A00021,Sai Castings Industries LLP,"Plot No. 378, Station Road, Aurangabad",431045,SYNDSJTU4769
+A00022,Gupta Precision Parts LLP,"Plot No. 124, Station Road, Manesar",122085,SYNEYPNC7979
+A00023,Sai Castings LLP,"Plot No. 117, Ring Road, Manesar",122041,SYNWKYJV6475
+A00024,Krishna Bearings Industries Limited,"Plot No. 121, GT Road, Chennai",600095,SYNWYTPH7940
+A00025,Lakshmi Springs Private Limited,"Plot No. 330, Peenya Industrial Estate, Chennai",600008,SYNRNPXD7711
+A00026,Gupta Precision Parts Trading Private Limited,"Plot No. 257, Peenya Industrial Estate, Ludhiana",141011,SYNDJTMT0783
+A00027,Sethi Forgings Industries Private Limited,"Plot No. 124, MIDC Road, Ludhiana",141034,SYNQQLPD8537
+A00028,Agarwal Polymers,"Plot No. 58, Sector 37, Jamshedpur",831055,SYNMMGLM9042
+A00029,Gupta Precision Parts,"Plot No. 17, GT Road, Gurugram",122007,SYNMYGJM7861
+A00030,National Engineering Private Limited,"Plot No. 364, Ambattur Industrial Estate, Ludhiana",141041,SYNRVTCF3878
+A00031,Shree Forgings,"Plot No. 195, Udyog Vihar, Faridabad",121071,SYNRBWAY2176
+A00032,Iyer Precision Parts Private Limited,"Plot No. 226, Udyog Vihar, Faridabad",121009,SYNJWLAY8993
+A00033,Apex Alloys Limited,,360089,SYNYXANU8042
+A00034,Bansal Castings Works Private Limited,"Plot No. 214, Ring Road, Rajkot",360042,SYNSAXTQ6038
+A00035,Sai Castings LLP,"Plot No. 372, Station Road, Aurangabad",431045,SYNJHVGQ6904
+A00036,Durga Packaging Private Limited,"Plot No. 62, Sector 37, Manesar",122087,SYNXRVAT0759
+A00037,Mittal Machine Tools Limited,"Plot No. 97, Ring Road, Rajkot",360074,SYNNHPBL7662
+A00038,Prime Auto Components Private Limited,"Plot No. 62, Focal Point, Chennai",600045,SYNTPXMC8506
+A00039,Super Springs Enterprises,"Plot No. 256, Peenya Industrial Estate, Aurangabad",431038,SYNGTYZP1207
+A00040,Kumar Forgings Limited,"Plot No. 265, Focal Point, Aurangabad",431016,SYNQFFGG2061
+A00041,Ganesh Steel Private Limited,"Plot No. 226, MIDC Road, Chennai",600063,
+A00042,Iyer Polymers,"Plot No. 161, Ring Road, Pune",411006,SYNUHZEA4899
+A00043,Sharma Castings Limited,"Plot No. 111, Station Road, Gurugram",122071,SYNZVSPD4341
+A00044,Precision Fasteners Limited,"Plot No. 94, Station Road, Jamshedpur",831064,SYNZGHZH4333
+A00045,Star Packaging Private Limited,"Plot No. 379, Udyog Vihar, Bengaluru",560013,
+A00046,Mahalaxmi Polymers Limited,"Plot No. 301, GT Road, Gurugram",122097,SYNYNCKF9396
+A00047,Shree Bearings LLP,"Plot No. 185, Peenya Industrial Estate, Chennai",600014,SYNECFPQ8886
+A00048,Kapoor Engineering Private Limited,"Plot No. 363, Sector 37, Gurugram",122030,SYNCBLCS3473
+A00049,Gupta Precision Parts Limited,"Plot No. 29, Ring Road, Aurangabad",431009,SYNKYSNE8902
+A00050,Precision Forgings Private Limited,"Plot No. 98, Station Road, Ludhiana",141059,SYNCXGWW9005
+A00051,Durga Polymers LLP,"Plot No. 345, GT Road, Faridabad",121029,SYNGEABH7917
+A00052,Mehta Castings Enterprises Private Limited,"Plot No. 99, Sector 37, Aurangabad",431051,SYNDYQWM1868
+A00053,Kumar Castings Limited,"Plot No. 341, Ambattur Industrial Estate, Faridabad",121061,SYNNXKLF0881
+A00054,Precision Machine Tools LLP,"Plot No. 347, Industrial Area Phase 2, Aurangabad",431034,SYNFANQT8317
+A00055,Mahalaxmi Alloys Private Limited,"Plot No. 383, Udyog Vihar, Aurangabad",431082,SYNUMXQY6122
+A00056,Agarwal Hydraulics Private Limited,"Plot No. 383, GT Road, Faridabad",121082,
+A00057,Venkatesh Precision Parts,"Plot No. 199, MIDC Road, Bengaluru",560061,SYNEFGHB6046
+A00058,Patel Logistics Limited,"Plot No. 336, Station Road, Rajkot",360093,
+A00059,Iyer Rubber Products,"Plot No. 120, Ambattur Industrial Estate, Rajkot",360088,
+A00060,Gupta Engineering Works Private Limited,"Plot No. 364, MIDC Road, Chennai",600049,SYNMWSNX8501
+A00061,Metro Castings Private Limited,"Plot No. 94, Ring Road, Bengaluru",560052,SYNNQJNY7621
+A00062,Goyal Rubber Products Limited,"Plot No. 189, Station Road, Faridabad",121029,SYNEREQZ9568
+A00063,Sethi Fasteners Limited,"Plot No. 159, Ambattur Industrial Estate, Rajkot",360063,SYNBCBHV3087
+A00064,Reddy Forgings Limited,"Plot No. 23, GT Road, Chennai",600006,SYNLKSNT7403
+A00065,Patel Rubber Products,"Plot No. 230, GT Road, Faridabad",121062,SYNFHPVE9298
+A00066,Mehta Packaging Limited,"Plot No. 359, Station Road, Manesar",122063,SYNFSBLC2927
+A00067,Mahalaxmi Logistics LLP,"Plot No. 130, GT Road, Gurugram",122092,SYNYWJPN5743
+A00068,Ganesh Castings Enterprises Private Limited,"Plot No. 29, Station Road, Ludhiana",141043,SYNUTEPE0450
+A00069,Sethi Fasteners Limited,"Plot No. 205, Peenya Industrial Estate, Ludhiana",141019,SYNWYADP3287
+A00070,Gupta Precision Parts Limited,"Plot No. 251, Peenya Industrial Estate, Ludhiana",141011,SYNUAHKB4384
+A00071,Ganesh Logistics Private Limited,"Plot No. 327, Focal Point, Pune",411091,SYNDCVEN9212
+A00072,Ganesh Castings,"Plot No. 339, Peenya Industrial Estate, Chennai",600063,SYNVQPJG8156
+A00073,Agarwal Logistics Limited,"Plot No. 165, Station Road, Manesar",122062,SYNLFNLK7935
+A00074,Mahalaxmi Packaging Private Limited,"Plot No. 235, GT Road, Bengaluru",560034,SYNXRSWL9696
+A00075,Annapurna Alloys Industries Limited,"Plot No. 313, Industrial Area Phase 2, Aurangabad",431063,SYNXRTFJ8963
+A00076,National Steel,"Plot No. 217, Station Road, Rajkot",360020,SYNGKGBU8050
+A00077,Jindal Electricals Private Limited,"Plot No. 95, MIDC Road, Ludhiana",141017,SYNZHXJZ1326
+A00078,Prime Rubber Products,,360008,
+A00079,Durga Pipes Private Limited,"Plot No. 195, Ambattur Industrial Estate, Ludhiana",141022,SYNLUXEF2206
+A00080,Mehta Machine Tools Private Limited,"Plot No. 350, Ambattur Industrial Estate, Bengaluru",560013,SYNTWMPV4544
+A00081,Krishna Bearings Limited,"Plot No. 115, GT Road, Chennai",600095,
+A00082,Eagle Alloys LLP,"Plot No. 381, Industrial Area Phase 2, Gurugram",122026,SYNVQHWY5989
+A00083,Shree Rubber Products Private Limited,"Plot No. 237, Ambattur Industrial Estate, Gurugram",122038,SYNXCJDG9755
+A00084,Annapurna Steel LLP,"Plot No. 383, Station Road, Rajkot",360015,SYNQCEHX6851
+A00085,Shree Rubber Products,"Plot No. 109, Ring Road, Pune",411083,SYNSEFFH9431
+A00086,Mittal Electricals,"Plot No. 15, MIDC Road, Gurugram",122087,SYNBDNBC6629
+A00087,National Logistics Works LLP,"Plot No. 305, Peenya Industrial Estate, Pune",411030,SYNPYJQK3671
+A00088,Arora Auto Components,"Plot No. 361, Station Road, Chennai",600028,SYNVKYRG1217
+A00089,Balaji Lubricants LLP,"Plot No. 248, Sector 37, Aurangabad",431055,
+A00090,Vijay Bearings LLP,"Plot No. 211, Udyog Vihar, Bengaluru",560057,SYNZWZJE3122
+A00091,Durga Alloys Trading,"Plot No. 308, Udyog Vihar, Gurugram",122011,SYNCRAZT0531
+A00092,Sharma Auto Components Limited,"Plot No. 124, Peenya Industrial Estate, Bengaluru",560006,SYNXLNDN4840
+A00093,Kumar Steel Limited,"Plot No. 5, Peenya Industrial Estate, Manesar",122054,SYNREWST5744
+A00094,Eagle Alloys Limited,"Plot No. 230, Station Road, Chennai",600088,SYNCFFZS1606
+A00095,Durga Rubber Products LLP,,360010,SYNYLSHF8182
+A00096,Royal Fasteners LLP,"Plot No. 288, Station Road, Aurangabad",431018,SYNDVZUH3083
+A00097,Royal Machine Tools Limited,"Plot No. 175, Peenya Industrial Estate, Ludhiana",141048,SYNKZLUV1022
+A00098,Sunrise Steel Limited,"Plot No. 1, Udyog Vihar, Gurugram",122047,SYNPCXLV5148
+A00099,Mittal Steel Limited,"Plot No. 70, Peenya Industrial Estate, Aurangabad",431076,SYNVQWZW9688
+A00100,Kapoor Logistics,"Plot No. 42, Focal Point, Gurugram",122085,SYNUUSLJ3534
+A00101,Annapurna Fasteners Private Limited,"Plot No. 129, MIDC Road, Jamshedpur",831083,SYNRMTDY8141
+A00102,Vijay Pipes Private Limited,"Plot No. 227, Ambattur Industrial Estate, Bengaluru",560088,SYNGYURC8707
+A00103,Mittal Steel Limited,"Plot No. 36, GT Road, Ludhiana",141018,SYNKDWQV7497
+A00104,Gupta Rubber Products,"Plot No. 281, Industrial Area Phase 2, Manesar",122027,SYNYRLHA0119
+A00105,Mittal Steel Industries Private Limited,"Plot No. 345, Sector 37, Manesar",122017,
+A00106,Royal Logistics Limited,,122090,SYNLNUAS7766
+A00107,Agarwal Tubes,"Plot No. 118, Sector 37, Rajkot",360012,SYNZDDLM4262
+A00108,Kumar Castings LLP,"Plot No. 397, Station Road, Rajkot",360042,SYNCTQAM3494
+A00109,Precision Pipes Limited,"Plot No. 251, Ambattur Industrial Estate, Manesar",122070,SYNWBSBC0062
+A00110,Balaji Precision Parts Private Limited,"Plot No. 144, Udyog Vihar, Jamshedpur",831089,SYNMGQQH5158
+A00111,Reddy Hydraulics,"Plot No. 216, GT Road, Gurugram",122075,SYNYAUNR0546
+A00112,Kapoor Springs Private Limited,,122071,
+A00113,Gupta Machine Tools Limited,"Plot No. 372, Peenya Industrial Estate, Pune",411027,SYNUZMBW4102
+A00114,Reddy Tubes Private Limited,"Plot No. 399, MIDC Road, Bengaluru",560063,
+A00115,Jindal Forgings,"Plot No. 226, Station Road, Pune",411039,SYNKQFPK9082
+A00116,Annapurna Alloys LLP,"Plot No. 307, Industrial Area Phase 2, Aurangabad",431063,
+A00117,Silver Electricals,"Plot No. 5, Sector 37, Bengaluru",560080,SYNUDCTG8425
+A00118,Balaji Castings Limited,"Plot No. 212, Ambattur Industrial Estate, Bengaluru",560071,
+A00119,Shree Springs,"Plot No. 126, Sector 37, Jamshedpur",831081,SYNZXXCX8949
+A00120,Apex Polymers Private Limited,"Plot No. 333, Udyog Vihar, Jamshedpur",831043,SYNXTNLW7809
+A00121,Mahalaxmi Precision Parts LLP,"Plot No. 133, Ring Road, Pune",411036,
+A00122,Reddy Auto Components Limited,"Plot No. 127, Peenya Industrial Estate, Chennai",600013,SYNBKNVP3259
+A00123,Reddy Springs Limited,"Plot No. 391, Ambattur Industrial Estate, Bengaluru",560065,SYNDWKWS9325
+A00124,Patel Pipes LLP,"Plot No. 174, Station Road, Chennai",600001,SYNFEUXN1201
+A00125,Sharma Polymers LLP,"Plot No. 378, Udyog Vihar, Gurugram",122014,SYNGSHPR0241
+A00126,Agarwal Auto Components,"Plot No. 17, Station Road, Pune",411034,SYNMCQDH3959
+A00127,Lakshmi Rubber Products Limited,"Plot No. 50, Sector 37, Rajkot",360069,SYNENQMX8692
+A00128,Annapurna Alloys,"Plot No. 50, Station Road, Manesar",122017,SYNZJZTF5135
+A00129,Arora Machine Tools Industries LLP,"Plot No. 43, GT Road, Ludhiana",141057,SYNTGWXQ5503
+A00130,National Steel Enterprises Private Limited,"Plot No. 219, Station Road, Rajkot",360020,SYNCVCXH6193
+A00131,Global Auto Components Trading,"Plot No. 128, MIDC Road, Pune",411004,SYNUCELW1778
+A00132,Royal Polymers Limited,"Plot No. 55, Ring Road, Ludhiana",141055,SYNWUJJT6959
+A00133,Goyal Auto Components LLP,"Plot No. 31, Udyog Vihar, Manesar",122084,SYNEYEHE5367
+A00134,Balaji Machine Tools LLP,"Plot No. 286, Ring Road, Bengaluru",560097,
+A00135,Kumar Steel Limited,"Plot No. 293, MIDC Road, Rajkot",360074,SYNXHDZJ3866
+A00136,Lakshmi Lubricants LLP,"Plot No. 47, MIDC Road, Bengaluru",560042,SYNZPFGE8588
+A00137,Silver Lubricants,"Plot No. 261, Ambattur Industrial Estate, Bengaluru",560091,SYNUKRAM5169
+A00138,Sai Steel,"Plot No. 255, Sector 37, Jamshedpur",831066,SYNMBRUF5241
+A00139,Mahalaxmi Logistics,"Plot No. 91, Sector 37, Manesar",122060,SYNUUQXU9552
+A00140,Goyal Steel LLP,"Plot No. 372, Station Road, Gurugram",122076,SYNUXREQ8755
+A00141,Bansal Machine Tools Industries LLP,"Plot No. 195, Ambattur Industrial Estate, Bengaluru",560062,SYNNFZCT1599
+A00142,Vijay Precision Parts Private Limited,"Plot No. 44, Sector 37, Faridabad",121056,
+A00143,Kapoor Springs,"Plot No. 13, Ring Road, Manesar",122014,SYNKPCDZ2545
+A00144,Patel Logistics,"Plot No. 10, GT Road, Faridabad",121041,SYNPEPYG6897
+A00145,Royal Pipes,"Plot No. 97, MIDC Road, Rajkot",360047,SYNPEKXE2010
+A00146,Unique Electricals Limited,"Plot No. 36, Focal Point, Jamshedpur",831049,SYNNEDAG8862
+A00147,Sethi Fasteners Industries Limited,"Plot No. 209, Peenya Industrial Estate, Ludhiana",141019,SYNXSTVL7986
+A00148,Reddy Tubes Private Limited,"Plot No. 391, Peenya Industrial Estate, Manesar",122017,SYNVPWPN6760
+A00149,Royal Logistics LLP,"Plot No. 367, Peenya Industrial Estate, Faridabad",121014,
+A00150,Sai Hydraulics,"Plot No. 150, Sector 37, Aurangabad",431018,SYNDYJLS6833
+A00151,Silver Engineering,"Plot No. 202, Industrial Area Phase 2, Faridabad",121020,
+A00152,Star Steel Private Limited,"Plot No. 199, Udyog Vihar, Ludhiana",141075,SYNYUGLZ3875
+A00153,Iyer Electricals,,121060,SYNUTZBQ9359
+A00154,Ganesh Tubes LLP,"Plot No. 120, Station Road, Aurangabad",431074,
+A00155,Krishna Hydraulics Private Limited,"Plot No. 370, Udyog Vihar, Bengaluru",560037,SYNVKMDU8327
+A00156,Kumar Engineering,"Plot No. 298, Industrial Area Phase 2, Gurugram",122089,SYNVEMCH2719
+A00157,National Auto Components Limited,"Plot No. 243, Station Road, Aurangabad",431027,SYNYXWAK6184
+A00158,National Rubber Products LLP,"Plot No. 77, Focal Point, Chennai",600011,SYNUXEMK6291
+A00159,Unique Castings Limited,"Plot No. 332, Station Road, Rajkot",360023,SYNTBNXG4615
+A00160,Kumar Forgings Limited,"Plot No. 354, Ring Road, Ludhiana",141007,SYNZRJMA5444
+A00161,Durga Pipes,"Plot No. 145, Ring Road, Bengaluru",560053,SYNLXVBW5151
+A00162,Prime Machine Tools LLP,"Plot No. 295, Ring Road, Jamshedpur",831090,
+A00163,Shree Packaging Private Limited,"Plot No. 164, Industrial Area Phase 2, Pune",411092,
+A00164,Global Castings,"Plot No. 112, Industrial Area Phase 2, Manesar",122048,SYNBVWXV7700
+A00165,Super Springs Private Limited,"Plot No. 250, Peenya Industrial Estate, Aurangabad",431038,SYNWGLSC1288
+A00166,Agarwal Bearings,"Plot No. 124, Ring Road, Jamshedpur",831024,
+A00167,Mehta Bearings LLP,"Plot No. 29, Ring Road, Gurugram",122093,
+A00168,Mittal Fasteners,"Plot No. 42, Focal Point, Pune",411068,SYNYMCUD0883
+A00169,Iyer Auto Components Private Limited,"Plot No. 252, Udyog Vihar, Faridabad",121074,
+A00170,Ganesh Polymers,"Plot No. 189, Sector 37, Chennai",600052,
+A00171,Royal Fasteners Works,"Plot No. 87, Sector 37, Chennai",600023,SYNXHJWU3618
+A00172,Sethi Fasteners Limited,"Plot No. 175, MIDC Road, Pune",411042,SYNBAEUY2185
+A00173,Shree Rubber Products LLP,"Plot No. 210, Ambattur Industrial Estate, Jamshedpur",831025,SYNAYZAU8180
+A00174,Sai Fasteners,"Plot No. 112, Ambattur Industrial Estate, Jamshedpur",831027,SYNLKAGG1739
+A00175,Shree Hydraulics Limited,"Plot No. 309, Udyog Vihar, Faridabad",121070,SYNKLDCL4479
+A00176,Iyer Springs Private Limited,"Plot No. 74, Ring Road, Chennai",600067,SYNXEGZB7681
+A00177,Royal Springs LLP,"Plot No. 58, MIDC Road, Chennai",600005,SYNGCQSA7823
+A00178,Silver Logistics,"Plot No. 392, Station Road, Faridabad",121049,SYNNXARF8326
+A00179,Kumar Packaging,"Plot No. 261, MIDC Road, Pune",411012,SYNBDEWF6916
+A00180,Krishna Engineering Private Limited,"Plot No. 23, Industrial Area Phase 2, Aurangabad",431032,SYNBRMNE2086
+A00181,Mahalaxmi Lubricants,"Plot No. 377, MIDC Road, Jamshedpur",831046,SYNBHRHC4530
+A00182,Reddy Alloys LLP,"Plot No. 41, Udyog Vihar, Faridabad",121081,SYNVMUGY1034
+A00183,Mittal Packaging,"Plot No. 197, Station Road, Ludhiana",141074,
+A00184,Balaji Electricals Private Limited,"Plot No. 303, MIDC Road, Jamshedpur",831014,
+A00185,Balaji Pipes Limited,"Plot No. 90, Ambattur Industrial Estate, Pune",411043,SYNTPQHN2266
+A00186,Goyal Rubber Products Limited,"Plot No. 365, Ring Road, Aurangabad",431026,SYNGVYKX5228
+A00187,Prime Electricals Limited,"Plot No. 253, Focal Point, Bengaluru",560094,SYNTHEAP0385
+A00188,Sai Bearings,"Plot No. 331, GT Road, Faridabad",121017,
+A00189,Annapurna Rubber Products,"Plot No. 283, Industrial Area Phase 2, Aurangabad",431012,SYNHDQDW2748
+A00190,Balaji Precision Parts,"Plot No. 17, Sector 37, Pune",411085,SYNRSVYU4053
+A00191,National Packaging LLP,"Plot No. 249, Ambattur Industrial Estate, Rajkot",360073,SYNSLNJF0593
+A00192,Ganesh Auto Components,"Plot No. 368, Ring Road, Ludhiana",141013,SYNXEATF6773
+A00193,Sunrise Tubes,"Plot No. 70, Ambattur Industrial Estate, Chennai",600019,SYNWUFLC8812
+A00194,Sharma Steel LLP,"Plot No. 233, Sector 37, Aurangabad",431087,SYNZXJUN5137
+A00195,Bharat Engineering Private Limited,"Plot No. 318, Station Road, Faridabad",121025,SYNLRQLV4929
+A00196,Lakshmi Bearings Limited,"Plot No. 11, GT Road, Pune",411031,SYNERXDU3745
+A00197,Silver Machine Tools Limited,"Plot No. 243, Ambattur Industrial Estate, Manesar",122029,
+A00198,Apex Polymers Private Limited,"Plot No. 383, GT Road, Chennai",600056,SYNDWYDQ2400
+A00199,Mittal Fasteners LLP,"Plot No. 344, Udyog Vihar, Chennai",600057,SYNSQDHH1509
+A00200,Vijay Rubber Products Private Limited,"Plot No. 356, Ring Road, Gurugram",122040,SYNQRALG8338
+A00201,Agarwal Alloys Limited,"Plot No. 182, Udyog Vihar, Rajkot",360024,SYNPVAUR3846
+A00202,Reddy Polymers,"Plot No. 308, Focal Point, Aurangabad",431092,SYNXMYQD1305
+A00203,Sai Bearings,"Plot No. 41, Peenya Industrial Estate, Pune",411082,SYNBMTZP5094
+A00204,Star Tubes,"Plot No. 118, Ring Road, Pune",411073,SYNHRTWX5477
+A00205,Annapurna Machine Tools LLP,,122035,
+A00206,Krishna Engineering Enterprises Private Limited,"Plot No. 371, Ring Road, Ludhiana",141062,SYNEBFJF8699
+A00207,Royal Pipes Limited,"Plot No. 44, MIDC Road, Ludhiana",141083,SYNPQYVP9278
+A00208,Krishna Engineering Works Private Limited,"Plot No. 27, Industrial Area Phase 2, Aurangabad",431032,SYNMDSXB2380
+A00209,Apex Pipes Private Limited,"Plot No. 20, Station Road, Jamshedpur",831077,SYNPMZLP9816
+A00210,Metro Electricals Private Limited,"Plot No. 224, MIDC Road, Aurangabad",431029,
+A00211,Prime Steel Private Limited,"Plot No. 277, Ring Road, Bengaluru",560018,SYNEHNYE3166
+A00212,Venkatesh Logistics,"Plot No. 197, Ambattur Industrial Estate, Bengaluru",560078,SYNYHJNL4722
+A00213,Iyer Electricals Private Limited,"Plot No. 303, Station Road, Chennai",600046,SYNSCKQQ0054
+A00214,Bharat Tubes,,360051,SYNWUGTV8331
+A00215,Apex Rubber Products,"Plot No. 10, Udyog Vihar, Gurugram",122010,SYNLUPUN6416
+A00216,Vijay Precision Parts Private Limited,"Plot No. 46, Udyog Vihar, Jamshedpur",831034,SYNHMCVB6698
+A00217,Durga Alloys Private Limited,"Plot No. 304, Udyog Vihar, Gurugram",122011,
+A00218,Star Engineering Limited,"Plot No. 113, Ring Road, Jamshedpur",831080,SYNJXZXX2104
+A00219,Ganesh Bearings LLP,"Plot No. 57, Ring Road, Aurangabad",431004,SYNHPYUN5666
+A00220,Metro Alloys LLP,"Plot No. 83, MIDC Road, Chennai",600001,SYNLQYEB2590
+A00221,Precision Packaging Limited,"Plot No. 215, Udyog Vihar, Jamshedpur",831074,SYNNPFRW8282
+A00222,Venkatesh Machine Tools LLP,"Plot No. 325, Industrial Area Phase 2, Bengaluru",560058,SYNRHMTN6296
+A00223,Vijay Bearings Limited,"Plot No. 291, Focal Point, Chennai",600077,SYNHHXAM1728
+A00224,Sai Alloys,"Plot No. 197, Industrial Area Phase 2, Pune",411016,SYNUTMLX4601
+A00225,Precision Fasteners,"Plot No. 182, Sector 37, Pune",411080,SYNZEHFF6025
+A00226,Precision Tubes,"Plot No. 249, Industrial Area Phase 2, Chennai",600072,SYNKTYRG9285
+A00227,Goyal Precision Parts LLP,"Plot No. 196, Sector 37, Rajkot",360060,SYNWEFWL6996
+A00228,Kapoor Rubber Products Private Limited,"Plot No. 257, Peenya Industrial Estate, Manesar",122051,SYNMSAXH9282
+A00229,Super Steel Limited,"Plot No. 305, Peenya Industrial Estate, Pune",411059,
+A00230,Sharma Castings Trading Private Limited,"Plot No. 113, Station Road, Gurugram",122071,SYNVTAWS9324
+A00231,Eagle Hydraulics Limited,"Plot No. 161, Industrial Area Phase 2, Manesar",122029,SYNYZWPJ5257
+A00232,Patel Engineering Private Limited,"Plot No. 52, Sector 37, Pune",411058,SYNVXYBH0673
+A00233,Eagle Alloys LLP,"Plot No. 91, Peenya Industrial Estate, Faridabad",121052,
+A00234,Agarwal Hydraulics Enterprises Private Limited,"Plot No. 385, GT Road, Faridabad",121082,
+A00235,Mittal Steel Private Limited,"Plot No. 339, Sector 37, Manesar",122017,SYNAMHUL0240
+A00236,Royal Forgings LLP,"Plot No. 29, MIDC Road, Manesar",122005,SYNEBXUV4510
+A00237,Jindal Packaging Private Limited,"Plot No. 233, Peenya Industrial Estate, Ludhiana",141006,SYNWLDYS4498
+A00238,Precision Rubber Products Limited,"Plot No. 56, Ambattur Industrial Estate, Rajkot",360083,SYNVCJET3411
+A00239,Silver Bearings Enterprises LLP,"Plot No. 114, GT Road, Chennai",600003,SYNHHJKC9693
+A00240,Apex Lubricants Limited,"Plot No. 396, Peenya Industrial Estate, Ludhiana",141094,SYNXUGSL2580
+A00241,Arora Fasteners,"Plot No. 117, Peenya Industrial Estate, Ludhiana",141044,SYNQNPZD5654
+A00242,Gupta Bearings LLP,"Plot No. 370, Ambattur Industrial Estate, Gurugram",122069,SYNKASYX6211
+A00243,Ganesh Forgings Private Limited,"Plot No. 360, MIDC Road, Bengaluru",560017,
+A00244,Gupta Polymers Limited,"Plot No. 284, Station Road, Ludhiana",141025,SYNPXNXZ2994
+A00245,Global Auto Components LLP,"Plot No. 233, Station Road, Ludhiana",141021,SYNMMGXJ1928
+A00246,Sharma Springs Limited,"Plot No. 85, Peenya Industrial Estate, Manesar",122010,SYNSWJGE2259
+A00247,Kapoor Steel LLP,"Plot No. 45, GT Road, Bengaluru",560058,SYNHQUVX6507
+A00248,Arora Machine Tools,"Plot No. 41, GT Road, Ludhiana",141057,SYNUQCRQ5170
+A00249,Lakshmi Bearings Private Limited,"Plot No. 160, MIDC Road, Faridabad",121075,SYNAKUXN6319
+A00250,Sethi Forgings LLP,"Plot No. 122, MIDC Road, Ludhiana",141034,SYNLNYZL5743
+A00251,Kumar Castings Limited,"Plot No. 93, Peenya Industrial Estate, Aurangabad",431033,SYNNADYH6730
+A00252,Iyer Fasteners,"Plot No. 349, Sector 37, Aurangabad",431068,SYNKPBEE3569
+A00253,Precision Tubes Limited,"Plot No. 94, Focal Point, Aurangabad",431056,SYNSBDSE4225
+A00254,Durga Packaging,"Plot No. 54, Focal Point, Chennai",600019,SYNLZCHM5215
+A00255,Eagle Alloys Limited,"Plot No. 339, MIDC Road, Gurugram",122058,SYNTKNVU7335
+A00256,Agarwal Fasteners LLP,"Plot No. 82, Station Road, Manesar",122012,SYNWMJCM2064
+A00257,Royal Lubricants Works LLP,"Plot No. 40, Ring Road, Bengaluru",560036,SYNBJPCR3574
+A00258,National Machine Tools LLP,"Plot No. 69, Ambattur Industrial Estate, Faridabad",121016,SYNFTNSE3004
+A00259,Balaji Lubricants LLP,"Plot No. 23, MIDC Road, Bengaluru",560070,SYNLWFXQ7221
+A00260,Sai Rubber Products Private Limited,"Plot No. 266, GT Road, Faridabad",121013,SYNZHTNG3839
+A00261,National Polymers Industries Private Limited,"Plot No. 52, Ambattur Industrial Estate, Manesar",122066,SYNTZSBX5929
+A00262,Eagle Auto Components Limited,"Plot No. 385, Station Road, Pune",411037,SYNXJEBY4380
+A00263,Kumar Packaging Limited,"Plot No. 103, Focal Point, Faridabad",121088,SYNTAZQY3741
+A00264,Bansal Machine Tools Private Limited,"Plot No. 193, Ambattur Industrial Estate, Bengaluru",560062,SYNUWXHF7104
+A00265,Mahalaxmi Fasteners LLP,,411013,SYNGKHMF4082
+A00266,Venkatesh Machine Tools Private Limited,"Plot No. 314, Udyog Vihar, Bengaluru",560067,SYNDQQBH8860
+A00267,Shree Bearings Industries LLP,"Plot No. 191, Peenya Industrial Estate, Chennai",600014,
+A00268,Unique Hydraulics LLP,"Plot No. 51, Industrial Area Phase 2, Faridabad",121029,SYNSZSTU9375
+A00269,Ganesh Rubber Products Enterprises LLP,"Plot No. 339, Focal Point, Rajkot",360037,SYNNSQTJ9912
+A00270,Kumar Fasteners,,141023,SYNMTTRJ4956
+A00271,Bansal Rubber Products,"Plot No. 162, MIDC Road, Manesar",122080,SYNBMARE3688
+A00272,Balaji Fasteners LLP,"Plot No. 282, Ring Road, Aurangabad",431035,SYNEYKUH2149
+A00273,Precision Electricals Limited,"Plot No. 346, Focal Point, Faridabad",121096,SYNWTNHS4066
+A00274,Patel Polymers LLP,"Plot No. 236, Focal Point, Manesar",122012,SYNPDHPU6816
+A00275,Sethi Tubes Private Limited,"Plot No. 176, Peenya Industrial Estate, Jamshedpur",831006,SYNDWQAD2770
+A00276,Durga Packaging,"Plot No. 90, Focal Point, Pune",411040,SYNZYKEF0969
+A00277,Royal Springs Private Limited,"Plot No. 244, Ring Road, Rajkot",360057,
+A00278,Vijay Logistics Private Limited,"Plot No. 65, Industrial Area Phase 2, Rajkot",360031,SYNWMMNU0927
+A00279,Krishna Hydraulics Works LLP,"Plot No. 372, Udyog Vihar, Bengaluru",560037,SYNHPTVV8094
+A00280,Vijay Pipes Industries,"Plot No. 233, Ambattur Industrial Estate, Bengaluru",560088,SYNKZANJ0391
+A00281,Bharat Polymers Limited,"Plot No. 385, Ring Road, Rajkot",360022,SYNNAHHZ2309
+A00282,Balaji Pipes,,600050,SYNAYGGJ1918
+A00283,Gupta Engineering Private Limited,"Plot No. 360, MIDC Road, Chennai",600049,SYNBRHGQ5433
+A00284,Annapurna Alloys LLP,"Plot No. 191, Ring Road, Rajkot",360075,SYNKQDRB9991
+A00285,Prime Fasteners,"Plot No. 233, Peenya Industrial Estate, Jamshedpur",831057,SYNCVVAH8498
+A00286,Star Polymers Private Limited,"Plot No. 394, Industrial Area Phase 2, Chennai",600084,SYNUHTZZ0262
+A00287,Global Hydraulics Limited,"Plot No. 1, Sector 37, Faridabad",121062,
+A00288,Goyal Auto Components Private Limited,"Plot No. 232, Udyog Vihar, Rajkot",360082,SYNCNSZJ5775
+A00289,Venkatesh Castings LLP,"Plot No. 185, Industrial Area Phase 2, Aurangabad",431017,SYNNUPMT2710
+A00290,Sunrise Pipes LLP,"Plot No. 219, Udyog Vihar, Jamshedpur",831012,SYNNXDFE7530
+A00291,Lakshmi Alloys Works Private Limited,"Plot No. 10, Ring Road, Pune",411097,SYNKKQZS9856
+A00292,Sai Electricals Private Limited,"Plot No. 26, Sector 37, Aurangabad",431012,
+A00293,Silver Engineering Works,"Plot No. 204, Industrial Area Phase 2, Faridabad",121020,SYNKNRRX4186
+A00294,Reddy Precision Parts Trading Limited,"Plot No. 78, GT Road, Pune",411047,SYNMVUES1615
+A00295,Reddy Steel Private Limited,"Plot No. 83, Ambattur Industrial Estate, Jamshedpur",831068,SYNEQKJT5708
+A00296,Mehta Castings Limited,"Plot No. 93, Sector 37, Aurangabad",431051,SYNPLQAF7937
+A00297,Sethi Lubricants,"Plot No. 243, GT Road, Rajkot",360025,
+A00298,Iyer Springs Private Limited,"Plot No. 231, Industrial Area Phase 2, Manesar",122044,SYNYCSWF0377
+A00299,Lakshmi Packaging Private Limited,"Plot No. 81, Industrial Area Phase 2, Pune",411036,SYNNMXNN9380
+A00300,Global Auto Components,"Plot No. 122, MIDC Road, Pune",411004,SYNMTUMQ8291
+A00301,Balaji Forgings Limited,"Plot No. 56, Ring Road, Ludhiana",141025,SYNGTQEP2473
+A00302,Sharma Auto Components Works,"Plot No. 207, Ring Road, Bengaluru",560023,
+A00303,Sai Packaging LLP,"Plot No. 52, Focal Point, Ludhiana",141039,SYNLEFZP7528
+A00304,Prime Packaging LLP,"Plot No. 225, MIDC Road, Chennai",600079,SYNWSAXT4124
+A00305,Mehta Logistics Limited,"Plot No. 171, Station Road, Bengaluru",560092,SYNXTCQU2171
+A00306,Iyer Engineering,"Plot No. 349, Peenya Industrial Estate, Bengaluru",560076,SYNARDJC6335
+A00307,Krishna Packaging LLP,"Plot No. 328, Udyog Vihar, Gurugram",122069,SYNVBVBX1001
+A00308,Unique Steel LLP,"Plot No. 134, Station Road, Bengaluru",560025,SYNESHBV6520
+A00309,Kapoor Bearings LLP,"Plot No. 326, Peenya Industrial Estate, Faridabad",121009,SYNTNGPG7454
+A00310,Lakshmi Logistics Private Limited,"Plot No. 134, Focal Point, Chennai",600081,
+A00311,National Packaging LLP,"Plot No. 242, Industrial Area Phase 2, Chennai",600075,SYNHFDHX3480
+A00312,Sharma Auto Components Private Limited,"Plot No. 203, Ring Road, Bengaluru",560023,SYNGLLXR7027
+A00313,Iyer Alloys,"Plot No. 387, Peenya Industrial Estate, Gurugram",122039,SYNAPKVH0853
+A00314,Sethi Steel LLP,"Plot No. 392, MIDC Road, Rajkot",360051,SYNHUEBS6780
+A00315,Sharma Steel,"Plot No. 31, Industrial Area Phase 2, Pune",411065,
+A00316,Ganesh Tubes LLP,"Plot No. 288, GT Road, Aurangabad",431085,SYNRSNLF7858
+A00317,Lakshmi Tubes Private Limited,"Plot No. 170, Focal Point, Aurangabad",431057,SYNDSQAZ2621
+A00318,Iyer Auto Components,"Plot No. 195, Ambattur Industrial Estate, Chennai",600057,SYNKUPKU9091
+A00319,Precision Springs LLP,"Plot No. 359, Industrial Area Phase 2, Aurangabad",431032,
+A00320,Global Tubes Private Limited,"Plot No. 37, MIDC Road, Chennai",600022,SYNKVZUK7174
+A00321,Durga Electricals Private Limited,"Plot No. 226, MIDC Road, Jamshedpur",831030,SYNGXMEZ1103
+A00322,Super Logistics Private Limited,"Plot No. 390, Peenya Industrial Estate, Rajkot",360027,SYNJTEKQ7109
+A00323,Sunrise Fasteners LLP,"Plot No. 273, Station Road, Chennai",600057,SYNXDJEF4109
+A00324,Ganesh Castings Private Limited,"Plot No. 23, Station Road, Ludhiana",141043,SYNEWJFZ7868
+A00325,Reddy Castings,"Plot No. 394, Station Road, Rajkot",360089,
+A00326,Patel Machine Tools Private Limited,"Plot No. 4, Ambattur Industrial Estate, Faridabad",121097,SYNZUBYC5814
+A00327,Sai Polymers Private Limited,"Plot No. 250, MIDC Road, Rajkot",360077,SYNWKBZU6105
+A00328,Sharma Polymers Trading LLP,"Plot No. 384, Udyog Vihar, Gurugram",122014,SYNZCUDS2619
+A00329,Venkatesh Forgings Private Limited,"Plot No. 225, Peenya Industrial Estate, Manesar",122026,
+A00330,Arora Hydraulics,"Plot No. 84, GT Road, Ludhiana",141049,SYNHJCPW3894
+A00331,Krishna Engineering Limited,"Plot No. 52, MIDC Road, Rajkot",360066,SYNNLTVY0260
+A00332,Arora Castings,"Plot No. 237, Ambattur Industrial Estate, Chennai",600076,
+A00333,Kapoor Hydraulics Limited,"Plot No. 176, Focal Point, Ludhiana",141023,
+A00334,Mittal Hydraulics Limited,"Plot No. 118, Udyog Vihar, Aurangabad",431059,SYNMEJGZ1069
+A00335,Patel Engineering Enterprises Limited,"Plot No. 307, Peenya Industrial Estate, Bengaluru",560023,SYNGJWPS0072
+A00336,Arora Steel Private Limited,"Plot No. 211, Industrial Area Phase 2, Bengaluru",560045,SYNXVGUU8245
+A00337,Patel Precision Parts LLP,"Plot No. 329, Station Road, Aurangabad",431062,SYNHXNKQ1027
+A00338,Royal Lubricants Limited,"Plot No. 34, Ring Road, Bengaluru",560036,SYNALNWT2996
+A00339,Silver Lubricants LLP,,600012,SYNUAVSN2405
+A00340,Metro Rubber Products,"Plot No. 347, Focal Point, Faridabad",121051,SYNMEKBK1574
+A00341,Star Alloys Private Limited,"Plot No. 360, Ring Road, Aurangabad",431006,SYNFREYZ6149
+A00342,Metro Springs Private Limited,"Plot No. 225, Peenya Industrial Estate, Aurangabad",431077,SYNBPZLV4013
+A00343,Reddy Springs Private Limited,"Plot No. 6, Ambattur Industrial Estate, Chennai",600088,SYNTJWLD4627
+A00344,Balaji Hydraulics Limited,"Plot No. 363, Peenya Industrial Estate, Bengaluru",560056,SYNFZSWJ9877
+A00345,Venkatesh Rubber Products Limited,"Plot No. 106, Station Road, Gurugram",122096,SYNNKWBH7613
+A00346,Mehta Rubber Products Limited,"Plot No. 68, Sector 37, Manesar",122001,
+A00347,Durga Engineering Limited,"Plot No. 294, GT Road, Ludhiana",141055,SYNKVLQT2329
+A00348,Agarwal Fasteners LLP,"Plot No. 133, Focal Point, Manesar",122094,SYNCCNTN8548
+A00349,Precision Packaging LLP,"Plot No. 89, Focal Point, Rajkot",360079,SYNUCXEL1341
+A00350,Mittal Machine Tools Limited,"Plot No. 114, Ring Road, Faridabad",121085,SYNLLMKG9878
+A00351,Silver Bearings LLP,"Plot No. 110, GT Road, Chennai",600003,SYNYJTST9921
+A00352,Bharat Springs Private Limited,,360043,SYNFZQWJ2054
+A00353,National Engineering Private Limited,"Plot No. 170, GT Road, Chennai",600058,SYNMCTZG0469
+A00354,Kumar Engineering LLP,,431049,SYNQTWMK4587
+A00355,Bansal Castings LLP,"Plot No. 210, Ring Road, Rajkot",360042,SYNXDFLP7468
+A00356,Royal Machine Tools,"Plot No. 185, Station Road, Aurangabad",431058,
+A00357,Sharma Rubber Products LLP,"Plot No. 221, GT Road, Chennai",600060,SYNQQXGS7214
+A00358,Sharma Logistics Private Limited,"Plot No. 215, Ambattur Industrial Estate, Jamshedpur",831054,SYNEEUUU1191
+A00359,Patel Engineering,"Plot No. 305, Peenya Industrial Estate, Bengaluru",560023,SYNRUTMM2414
+A00360,Eagle Auto Components,"Plot No. 246, Ambattur Industrial Estate, Bengaluru",560087,SYNZTKPA8106
+A00361,Goyal Steel Private Limited,"Plot No. 199, Station Road, Gurugram",122072,
+A00362,Apex Logistics LLP,"Plot No. 127, GT Road, Rajkot",360072,SYNKHKKY3757
+A00363,Sharma Pipes LLP,"Plot No. 268, Ring Road, Rajkot",360022,SYNMEZJZ1056
+A00364,Global Castings Private Limited,,122061,SYNVBHYW2020
+A00365,Precision Precision Parts,"Plot No. 46, GT Road, Aurangabad",431040,
+A00366,Bansal Alloys,"Plot No. 331, Peenya Industrial Estate, Pune",411058,SYNACKHN3495
+A00367,Sethi Lubricants Private Limited,"Plot No. 296, Station Road, Gurugram",122098,SYNFRSWQ4296
+A00368,Mittal Rubber Products LLP,"Plot No. 347, Station Road, Manesar",122002,SYNTTEDB0996
+A00369,Ganesh Rubber Products,"Plot No. 335, Focal Point, Rajkot",360037,SYNTADPE4565
+A00370,Prime Fasteners LLP,"Plot No. 130, Ambattur Industrial Estate, Jamshedpur",831035,SYNNCMNQ9334
+A00371,Star Alloys Trading,"Plot No. 362, Ring Road, Aurangabad",431006,
+A00372,Royal Forgings Limited,"Plot No. 313, Station Road, Pune",411059,SYNZUMBC4556
+A00373,Iyer Springs Private Limited,,121014,SYNSXZKA9435
+A00374,Ganesh Castings LLP,"Plot No. 342, Ambattur Industrial Estate, Aurangabad",431006,SYNHNVBA3432
+A00375,Apex Pipes LLP,"Plot No. 122, Station Road, Aurangabad",431061,SYNVLMFR6365
+A00376,Balaji Engineering,"Plot No. 381, Station Road, Manesar",122042,
+A00377,Vijay Castings Private Limited,"Plot No. 371, Sector 37, Aurangabad",431033,
+A00378,Mahalaxmi Bearings Limited,"Plot No. 398, Ring Road, Jamshedpur",831042,SYNZCXTN3878
+A00379,Gupta Precision Parts Limited,"Plot No. 234, GT Road, Rajkot",360050,SYNGVSZE1465
+A00380,Prime Electricals Private Limited,"Plot No. 155, Ring Road, Chennai",600034,SYNWMYHB1742
+A00381,Silver Electricals Limited,"Plot No. 47, Sector 37, Chennai",600088,SYNKYYVB3521
+A00382,Prime Packaging Enterprises LLP,"Plot No. 229, MIDC Road, Chennai",600079,SYNGYLGX4874
+A00383,Ganesh Alloys,"Plot No. 321, MIDC Road, Jamshedpur",831072,SYNRBMWX6856
+A00384,Annapurna Logistics Private Limited,"Plot No. 106, GT Road, Manesar",122073,SYNMTJVT2544
+A00385,Reddy Precision Parts LLP,"Plot No. 74, GT Road, Pune",411047,SYNNFYXL5770
+A00386,Gupta Alloys,"Plot No. 113, Focal Point, Aurangabad",431029,SYNJPRAN5627
+A00387,Vijay Castings LLP,"Plot No. 320, Station Road, Manesar",122049,SYNVSKQS9611
+A00388,Lakshmi Alloys LLP,"Plot No. 8, Ring Road, Pune",411097,SYNSGAXA3354
+A00389,Mittal Steel Industries Private Limited,"Plot No. 42, GT Road, Ludhiana",141018,SYNDKJEY7031
+A00390,Shree Springs Industries,"Plot No. 130, Sector 37, Jamshedpur",831081,
+A00391,National Machine Tools Private Limited,"Plot No. 335, Focal Point, Bengaluru",560067,SYNJNHSN5577
+A00392,Eagle Forgings,"Plot No. 192, Ring Road, Chennai",600019,
+A00393,Mittal Polymers Private Limited,"Plot No. 353, MIDC Road, Ludhiana",141065,SYNZMBDP3159
+A00394,Jindal Logistics Private Limited,"Plot No. 53, Focal Point, Ludhiana",141066,
+A00395,Apex Alloys Works,"Plot No. 376, Focal Point, Rajkot",360089,
+A00396,Balaji Machine Tools Trading,"Plot No. 292, Ring Road, Bengaluru",560097,SYNVSELV5269
+A00397,Metro Castings,"Plot No. 214, Sector 37, Manesar",122073,SYNXQFVN5902
+A00398,Silver Engineering Limited,"Plot No. 227, Station Road, Pune",411017,SYNSFABX5577
+A00399,Mahalaxmi Bearings Trading LLP,"Plot No. 404, Ring Road, Jamshedpur",831042,SYNDSXCB2203
